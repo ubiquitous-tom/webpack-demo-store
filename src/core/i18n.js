@@ -1,14 +1,13 @@
 import { Model } from 'backbone'
 import EventEmitter from 'events'
 import * as Handlebars from 'handlebars/runtime'
-import docCookies from 'doc-cookies'
 import Polyglot from 'node-polyglot'
 
 class I18n extends Model {
   initialize(phrases) {
     console.log('I18n initialize')
     this.eventEmitter = new EventEmitter()
-    this.currentLocale = docCookies.getItem('ATVLocale') || 'en'
+    this.currentLocale = 'en'
     this.polyglot = new Polyglot({
       phrases,
       locale: this.currentLocale,

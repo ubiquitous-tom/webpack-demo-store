@@ -16,7 +16,7 @@ class ReviewModel extends Model {
   //       Type: 'MONTHLY',
   //       Amount: '8.99',
   //       CurrencyDesc: 'USD',
-  //       PlanID: 'price_1R9rY52hcBjtiCUZrFuCAT03',
+  //       PlanID: 'price_1TE85G2hcBjtiCUZSxRsRlQ2',
   //     },
   //   }
   // }
