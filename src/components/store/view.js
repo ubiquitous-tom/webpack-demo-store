@@ -45,9 +45,9 @@ class StoreHome extends View {
 
     // Initialize late in order for all the element to be added to the main dom
     this.storeHomeHero = new StoreHomeHero({ model: this.model, i18n: this.i18n })
-    // this.storeHomeCalloout = new StoreHomeCallout({ model: this.model, i18n: this.i18n })
-    this.storeHomeCotent = new StoreHomeContent({ model: this.model, i18n: this.i18n })
+    // this.storeHomeCallout = new StoreHomeCallout({ model: this.model, i18n: this.i18n })
     this.storeHomeGift = new StoreHomeGift({ model: this.model, i18n: this.i18n })
+    this.storeHomeContent = new StoreHomeContent({ model: this.model, i18n: this.i18n })
 
     return this
   }

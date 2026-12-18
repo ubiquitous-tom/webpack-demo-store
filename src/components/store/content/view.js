@@ -8,7 +8,7 @@ class StoreHomeContent extends View {
     return '#landing'
   }
 
-  get temlate() {
+  get template() {
     return template
   }
 
@@ -21,7 +21,7 @@ class StoreHomeContent extends View {
   render() {
     console.log('StoreHomeContent render')
     console.log(this.model.attributes)
-    const html = this.temlate(this.model.attributes)
+    const html = this.template(this.model.attributes)
     // console.log(this.$el, html)
     this.$el.append(html)
 

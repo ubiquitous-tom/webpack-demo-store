@@ -745,9 +745,9 @@
             "MEMBERSHIP-OPTIONS": {
                 "type": "text",
                 "content": {
-                    "en": "Membership Options",
-                    "es": "Opciones de la suscripci\u00f3n",
-                    "uk": "Membership Options"
+                    "en": "Choose a Plan",
+                    "es": "Elige un plan",
+                    "uk": "Choose a Plan"
                 }
             },
             "STREAM-WORLDCLASS": {
@@ -897,9 +897,9 @@
             "GIVE-A-GIFT": {
                 "type": "text",
                 "content": {
-                    "en": "Give A Gift",
-                    "es": "Da un regalo",
-                    "uk": "Give A Gift"
+                    "en": "Buy Gift Now",
+                    "es": "Compra el regalo ahora",
+                    "uk": "Buy Gift Now"
                 }
             },
             "GIVE-ACORNTV": {
@@ -1020,6 +1020,14 @@
                     "en": "Gift an Acorn TV Gift Membership",
                     "es": "Regala una suscripci\u00f3n de Acorn TV",
                     "uk": "Gift an Acorn TV Gift Membership"
+                }
+            },
+            "GIFT-MEMBERSHIP-2026": {
+                "type": "text",
+                "content": {
+                    "en": "Gift an Acorn TV Subscription",
+                    "es": "Regala una suscripci\u00f3n de Acorn TV",
+                    "uk": "Gift an Acorn TV Subscription"
                 }
             },
             "YEAR-UNLIMITED-ACCESS": {
@@ -5713,17 +5721,17 @@
             "ACORNTV-STREAMS-2025": {
                 "type": "text",
                 "content": {
-                    "en": "Acorn TV is the go-to streaming destination for thrilling mysteries and suspense-driven dramas. Experience the world\u2019s best stories, from the criminally cozy to the daringly dark. Get wrapped up in mystery.",
-                    "es": "Acorn TV es la plataforma de streaming para disfrutar de misterios apasionantes y dramas llenos de suspenso. Vive las mejores historias del mundo, desde las m\u00e1s acogedoras hasta las m\u00e1s oscuras y atrevidas. D\u00e9jate envolver por el misterio.",
-                    "uk": "Acorn TV is the go-to streaming destination for thrilling mysteries and suspense-driven dramas. Experience the world\u2019s best stories, from the criminally cosy to the daringly dark. Get wrapped up in mystery."
+                    "en": "Acorn TV is the go-to streaming destination for brilliant mysteries and suspense-driven dramas. Experience the world\u2019s best stories, from the criminally cozy to the daringly dark. Get wrapped up in mystery.",
+                    "es": "Acorn TV es la plataforma de streaming para disfrutar de misterios brillantes y dramas llenos de suspenso. Vive las mejores historias del mundo, desde las m\u00e1s acogedoras hasta las m\u00e1s oscuras y atrevidas. D\u00e9jate envolver por el misterio.",
+                    "uk": "Acorn TV is the go-to streaming destination for brilliant mysteries and suspense-driven dramas. Experience the world\u2019s best stories, from the criminally cosy to the daringly dark. Get wrapped up in mystery."
                 }
             },
             "GIFT-PURCHASE-2025": {
                 "type": "text",
                 "content": {
-                    "en": "Your gift purchase entitles the recipient to a one-year Acorn TV membership. They'll enjoy thrilling mysteries and suspense-driven dramas \u2014 all world class, all in one place. ",
-                    "es": "La compra de tu regalo le brinda al destinatario una membres\u00eda de Acorn TV por un a\u00f1o. Va a poder disfrutar de misterios emocionantes y dramas llenos de suspenso \u2014 todo de clase mundial, todo en un mismo lugar.",
-                    "uk": "Your gift purchase entitles the recipient to a one-year Acorn TV membership. They'll enjoy thrilling mysteries and suspense-driven dramas \u2014 all world class, all in one place. "
+                    "en": "Let your loved ones unwrap a world of brilliant mysteries with a one-year Acorn TV subscription.",
+                    "es": "Permite que tus seres queridos descubran un mundo de misterios brillantes con una suscripci\u00f3n anual de Acorn TV.",
+                    "uk": "Let your loved ones unwrap a world of brilliant mysteries with a one-year Acorn TV subscription."
                 }
             },
             "SHARE-BRITISH-TV-2025": {
